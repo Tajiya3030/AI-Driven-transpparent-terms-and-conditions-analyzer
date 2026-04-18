@@ -1,0 +1,177 @@
+/* styles.css */
+
+#tc-ext-modal-box {
+    background: #ffffff;
+    width: 90%;
+    max-width: 500px;
+    max-height: 90vh;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    padding: 24px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    color: #333333;
+    animation: tc-slide-in 0.3s ease-out;
+}
+
+@keyframes tc-slide-in {
+    from { transform: translateY(20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.tc-ext-loading-container {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.tc-ext-title {
+    margin: 0 0 10px 0;
+    font-size: 22px;
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+.tc-ext-subtitle {
+    margin: 10px 0;
+    font-size: 14px;
+    color: #666;
+}
+
+.tc-ext-warning {
+    font-size: 14px;
+    color: #d32f2f;
+    margin-bottom: 20px;
+}
+
+.tc-ext-spinner {
+    border: 4px solid rgba(0, 0, 0, 0.1);
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border-left-color: #0066ff;
+    animation: tc-spin 1s linear infinite;
+    margin: 20px auto;
+}
+
+@keyframes tc-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Scrollable container for questions */
+.tc-ext-questions-scroll {
+    overflow-y: auto;
+    max-height: 50vh;
+    padding-right: 10px;
+    margin-bottom: 20px;
+}
+
+/* Custom scrollbar */
+.tc-ext-questions-scroll::-webkit-scrollbar {
+    width: 6px;
+}
+.tc-ext-questions-scroll::-webkit-scrollbar-track {
+    background: #f1f1f1; 
+    border-radius: 4px;
+}
+.tc-ext-questions-scroll::-webkit-scrollbar-thumb {
+    background: #c1c1c1; 
+    border-radius: 4px;
+}
+
+.tc-ext-question-block {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 12px;
+}
+
+.tc-ext-q-text {
+    margin: 0 0 10px 0;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.tc-ext-options {
+    display: flex;
+    gap: 20px;
+}
+
+.tc-ext-options label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.tc-ext-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    border-top: 1px solid #eeeeee;
+    padding-top: 16px;
+}
+
+.tc-ext-btn {
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: background-color 0.2s;
+}
+
+.tc-ext-btn-cancel {
+    background-color: #f1f3f5;
+    color: #495057;
+}
+
+.tc-ext-btn-cancel:hover {
+    background-color: #e2e6ea;
+}
+
+.tc-ext-btn-proceed {
+    background-color: #a0aab5; /* Disabled color */
+    color: white;
+    cursor: not-allowed;
+}
+
+.tc-ext-btn-proceed.active {
+    background-color: #0066ff;
+    cursor: pointer;
+}
+
+.tc-ext-btn-proceed.active:hover {
+    background-color: #005ce6;
+}
+
+/* Accessibility focusing */
+.tc-ext-btn:focus, input[type="radio"]:focus {
+    outline: 2px solid #0066ff;
+    outline-offset: 2px;
+}
+
+.tc-ext-brand-header {
+    background: #eef2f5;
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 15px;
+    color: #444;
+    text-align: center;
+    border: 1px solid #d1d9e0;
+}
+
+.tc-brand-name {
+    font-weight: 800;
+    color: #ff3b3b;
+    font-size: 19px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: inline-block;
+    vertical-align: middle;
+}

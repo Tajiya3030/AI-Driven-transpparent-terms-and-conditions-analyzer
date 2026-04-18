@@ -1,0 +1,49 @@
+/* popup.css */
+body {
+    width: 300px;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+.container {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.header h2 {
+    margin: 0 0 10px 0;
+    font-size: 18px;
+    color: #1a1a1a;
+}
+
+.description {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+
+.primary-btn {
+    background-color: #0066ff;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.2s;
+}
+
+.primary-btn:hover {
+    background-color: #005ce6;
+}
+
+.primary-btn:active {
+    transform: scale(0.98);
+}
